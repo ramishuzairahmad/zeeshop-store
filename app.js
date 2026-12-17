@@ -12,7 +12,7 @@
 
   /* ---------- config ---------- */
   var WA_NUMBER = '923335321999';
-  var WA_GROUP = 'https://wa.me/923335321999?text=Assalam-o-Alaikum!%20Mujhe%20ZeeShop%20se%20order%20karna%20hai';
+  var WA_GROUP = 'https://chat.whatsapp.com/I6oHVNTiUkqKgiHPDwjW3g';
 
   // Visitor/order notifications: paste the analytics endpoint URL
   // between the quotes to switch it on (empty = disabled, nothing
@@ -54,7 +54,7 @@
     en: {
       navHome: 'Home', navProducts: 'Products', navCategories: 'Categories',
       navContact: 'Contact', navCart: 'Cart',
-      waStrip: 'WhatsApp Par Order Karein — COD All Over Pakistan!',
+      waStrip: 'Join our WhatsApp Group — more exclusive discounts than website!',
       introMain: 'Imported Products — Market Se Aadhi Qeemat Par!',
       introSub: '3-Day Check Warranty • Packing Video • COD All Over Pakistan',
       takeStrip: 'Takeaway Also Available — Khud Aayein, Parcel Check Kar Ke Le Jayein!',
@@ -68,7 +68,7 @@
       trust4t: 'Packing Video', trust4s: 'Video sent before dispatch',
       joinGroup: 'Join our WhatsApp group',
       joinGroupSub: 'New lots, prices and deals first — direct on WhatsApp.',
-      joinGroupBtn: 'WhatsApp Par Order Karein', orderDirect: 'Or order direct:',
+      joinGroupBtn: 'Join WhatsApp Group', orderDirect: 'Or order direct:',
       yourCart: 'Your Cart', orderTotal: 'Order total',
       deliveryNote: 'COD All Over Pakistan • Delivery Rs 250 • Fateh Jang FREE',
       orderDetails: 'Order Details',
