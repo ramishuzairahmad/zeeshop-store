@@ -6,7 +6,7 @@
 <title>ZeeShop — Imported Lots, Aadhi Qeemat Par</title>
 <meta name="description" content="ZeeShop Pakistan — Amazon USA, Hong Kong aur China ke imported lots, working guarantee ke saath. WhatsApp par order karein." />
 <link rel="icon" href="data:," />
-<script>try{if(localStorage.getItem('zs-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<script>try{if(localStorage.getItem('zs-theme')!=='black')document.documentElement.dataset.theme='light'}catch(e){document.documentElement.dataset.theme='light'}</script>
 <link rel="preload" href="catalog.json" as="fetch" crossorigin />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -351,6 +351,30 @@
     .pm-img{min-height:0;aspect-ratio:4/3;max-height:320px}
     .pm-related .products{grid-template-columns:repeat(2,1fr)}
   }
+
+  /* ---------- contrast fixes: writing vs background opposite in both themes ---------- */
+  .cat-chip.active .n{color:rgba(26,20,5,.78)}
+  .sort-chip.active{color:#1a1405}
+  .p-icon-btn{color:#17130a}
+  .cod-line{color:#166534}
+  .p-cart-btn[disabled],.p-order-btn[disabled]{color:#ffffff}
+  .bottom-nav .on{color:var(--gold-2)}
+  .pm-body .crumb{color:#d8b4fe}
+  html[data-theme="light"] .cat-chip{background:#ffffff;color:#17130a;border-color:#d9c98f}
+  html[data-theme="light"] .cat-chip .n{color:#5f5747}
+  html[data-theme="light"] .cat-chip.active{background:var(--grad-btn);color:#1a1405;border-color:transparent}
+  html[data-theme="light"] .cat-chip.active .n{color:rgba(26,20,5,.78)}
+  html[data-theme="light"] .sort-chip{background:#fff8e6;border-color:#d9c98f;color:#6d28d9}
+  html[data-theme="light"] .sort-chip.active{background:#17130a;color:#ffd75e}
+  html[data-theme="light"] .qty button,html[data-theme="light"] .checkout-form input,html[data-theme="light"] .checkout-form textarea{background:#ffffff;color:#17130a}
+  html[data-theme="light"] .checkout-form input.cf-error,html[data-theme="light"] .checkout-form textarea.cf-error{background:#fff1f1;color:#17130a}
+  html[data-theme="light"] .pm-actions{background:#ffffff;box-shadow:0 -12px 24px rgba(160,120,20,.18)}
+  html[data-theme="light"] .pm-spec-table tbody tr:nth-child(odd){background:#fffaf0}
+  html[data-theme="light"] .search-chip.recent{background:#ffffff;color:#5f5747}
+  html[data-theme="light"] .bottom-nav .on{color:#6d28d9}
+  html[data-theme="light"] .pm-body .crumb{color:#6d28d9}
+  html[data-theme="light"] .p-old,html[data-theme="light"] .pm-price .old{color:#6b7280}
+  html[data-theme="light"] .product{border-color:#e7dcc0}
   @media(max-width:560px){
     .brand{font-size:16.5px;gap:6px}
     .brand .bag{width:31px;height:31px;flex-basis:31px}
@@ -441,7 +465,7 @@
   .toast{background:#1f1a10;color:#ffd75e;border:1px solid #d4af37}
   .pm-detail-btn,.pm-price .off,.cart-count{color:#1a1405}
 
-  /* ---------- black / white theme toggle (default: black + golden) ---------- */
+  /* ---------- black / white theme toggle (default: white/light, black via toggle) ---------- */
   .theme-toggle{width:28px;height:28px;flex:0 0 28px;border:1.5px solid var(--line);border-radius:50%;background:linear-gradient(90deg,#111 50%,#fff 50%);display:grid;place-items:center;padding:0}
   .theme-toggle span{width:13px;height:13px;border-radius:50%;background:linear-gradient(90deg,#fff 50%,#111 50%);border:1.5px solid var(--gold);display:block}
   .theme-toggle:active{transform:scale(.94)}
