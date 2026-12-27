@@ -543,7 +543,9 @@
     var head = $('shopHeadTitle');
     if (head) head.innerHTML = showSaved
       ? esc(t('savedTitle'))
-      : esc(t('allProducts')) + ' <span class="grad">' + esc(t('productsWord')) + '</span>';
+      : (currentFilter !== 'all'
+          ? esc(catLabel(currentFilter))
+          : esc(t('allProducts')) + ' <span class="grad">' + esc(t('productsWord')) + '</span>');
   }
   function toggleSaved(id) {
     var idx = wishlist.indexOf(id);
